@@ -1,6 +1,6 @@
-# CyEcoWatch — website
+# Avrio — website
 
-Ecology and animals of Cyprus, in one place. Working name; final name not decided yet.
+Ecology and animals of Cyprus, in one place. Avrio comes from the Greek word αύριο, "tomorrow".
 
 Plain static site (HTML, CSS, JavaScript), published with GitHub Pages. No build step.
 
