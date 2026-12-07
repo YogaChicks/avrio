@@ -13,7 +13,7 @@ h1,h2,h3{font-family:'Geologica','Inter',sans-serif;color:var(--navy)}
 
 .hero-wrap{padding:16px}
 .hero{position:relative;border-radius:28px;overflow:hidden;min-height:clamp(300px,42vh,400px);display:flex;flex-direction:column;justify-content:space-between;background:var(--teal)}
-.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 52%}
 .hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,48,70,.82) 0%,rgba(0,48,70,.45) 55%,rgba(0,48,70,.1) 100%)}
 .credit{position:absolute;right:20px;bottom:16px;color:#fff;font-size:13px;opacity:.85}
 .top{position:relative;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:18px clamp(20px,3vw,40px)}

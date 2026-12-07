@@ -10,4 +10,4 @@ Plain static site (HTML, CSS, JavaScript), published with GitHub Pages. No build
 - `content.js` — topics, videos and research; add new items here
 - `assets/` — images
 
-Header photo: Luca Severin / Unsplash.
+Header photo: Maciej Marko / Unsplash.
