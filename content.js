@@ -19,12 +19,12 @@ window.SITE_CONTENT = {
   //   title: { en: '...', el: '...', ru: '...' } }
   videos: [],
 
-  // Research. "type" is one of: cyprus, international, team. Example entry:
+  // Research. "type" is one of: cyprus, international. Example entry:
   // { type: 'cyprus', topic: 'air', url: 'https://...',
   //   title: { en: '...', el: '...', ru: '...' },
   //   summary: { en: '...', el: '...', ru: '...' } }
   research: [
-    { type: 'team', topic: 'energy', url: 'research/solar-panels-cyprus-2026.html', lang: 'ru',
+    { type: 'cyprus', topic: 'energy', url: 'research/solar-panels-cyprus-2026.html', lang: 'ru',
       title: {
         ru: 'Домашние солнечные панели на Кипре: отключения, кредиты и выгода для владельцев (2026)',
         en: 'Home solar panels in Cyprus: curtailments, credits and what owners gain (2026)',
