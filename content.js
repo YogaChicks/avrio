@@ -23,5 +23,18 @@ window.SITE_CONTENT = {
   // { type: 'cyprus', topic: 'air', url: 'https://...',
   //   title: { en: '...', el: '...', ru: '...' },
   //   summary: { en: '...', el: '...', ru: '...' } }
-  research: []
+  research: [
+    { type: 'team', topic: 'energy', url: 'research/solar-panels-cyprus-2026.html', lang: 'ru',
+      title: {
+        ru: 'Домашние солнечные панели на Кипре: отключения, кредиты и выгода для владельцев (2026)',
+        en: 'Home solar panels in Cyprus: curtailments, credits and what owners gain (2026)',
+        el: 'Οικιακά φωτοβολταϊκά στην Κύπρο: αποκοπές, πιστώσεις και όφελος για τους ιδιοκτήτες (2026)'
+      },
+      summary: {
+        ru: 'В январе–мае 2026 года сеть не приняла около 65% возможной солнечной выработки. Разбираем, почему так происходит, что случилось с накопленными кредитами, окупается ли домашняя батарея и что владелец может сделать сейчас.',
+        en: 'In January–May 2026 the grid did not take about 65% of possible solar output. Why this happens, what happened to stored credits, whether a home battery pays off, and what owners can do now.',
+        el: 'Τον Ιανουάριο–Μάιο 2026 το δίκτυο δεν απορρόφησε περίπου το 65% της δυνητικής ηλιακής παραγωγής. Γιατί συμβαίνει, τι έγινε με τις πιστώσεις, αν αποσβένεται μια οικιακή μπαταρία και τι μπορούν να κάνουν οι ιδιοκτήτες τώρα.'
+      }
+    }
+  ]
 };

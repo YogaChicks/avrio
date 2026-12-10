@@ -5,30 +5,32 @@
       heroSub:'Здесь будет название главного видео.',
       tabs:['Кипр','Международные','Наша команда'], kinds:['КИПР','МЕЖДУНАРОДНОЕ','НАША КОМАНДА'],
       cardTitle:'Здесь будет название исследования', cardText:'Краткое изложение: что изучали, что нашли и почему это важно для Кипра.',
-      more:'Читать', videoTitle:'Здесь будет название видео',
+      more:'Читать', inRu:'на русском', videoTitle:'Здесь будет название видео',
       about:'Платформа собирает информацию о зоозащите и экологии Кипра: местные и международные исследования, исследования нашей команды и видео об острых темах.' },
     en: { navTopics:'Topics', navResearch:'Research', navVideo:'Video', featured:'Featured video',
       heroTitle:'Ecology and animals of Cyprus, in one place', watch:'Watch',
       heroSub:'The title of the featured video goes here.',
       tabs:['Cyprus','International','Our team'], kinds:['CYPRUS','INTERNATIONAL','OUR TEAM'],
       cardTitle:'Study title goes here', cardText:'Short summary: what was studied, what was found and why it matters for Cyprus.',
-      more:'Read', videoTitle:'Video title goes here',
+      more:'Read', inRu:'in Russian', videoTitle:'Video title goes here',
       about:'The platform brings together information on animal protection and ecology in Cyprus: local and international research, our team’s research and videos on urgent issues.' },
     el: { navTopics:'Θέματα', navResearch:'Έρευνες', navVideo:'Βίντεο', featured:'Κύριο βίντεο',
       heroTitle:'Οικολογία και ζώα της Κύπρου, σε ένα μέρος', watch:'Δείτε',
       heroSub:'Εδώ θα μπει ο τίτλος του κύριου βίντεο.',
       tabs:['Κύπρος','Διεθνείς','Η ομάδα μας'], kinds:['ΚΥΠΡΟΣ','ΔΙΕΘΝΗΣ','Η ΟΜΑΔΑ ΜΑΣ'],
       cardTitle:'Εδώ θα μπει ο τίτλος της έρευνας', cardText:'Σύντομη περίληψη: τι μελετήθηκε, τι βρέθηκε και γιατί έχει σημασία για την Κύπρο.',
-      more:'Διαβάστε', videoTitle:'Εδώ θα μπει ο τίτλος του βίντεο',
+      more:'Διαβάστε', inRu:'στα ρωσικά', videoTitle:'Εδώ θα μπει ο τίτλος του βίντεο',
       about:'Η πλατφόρμα συγκεντρώνει πληροφορίες για την προστασία των ζώων και την οικολογία της Κύπρου: τοπικές και διεθνείς έρευνες, έρευνες της ομάδας μας και βίντεο για επείγοντα θέματα.' }
   };
   const C = window.SITE_CONTENT || { topics: [], videos: [], research: [] };
   const TYPES = ['cyprus', 'international', 'team'];
   const GRADS = ['linear-gradient(135deg,#b9aef0 0%,#0c6b68 100%)','linear-gradient(135deg,#0d9c90 0%,#003046 100%)','linear-gradient(135deg,#0c6b68 0%,#003046 100%)'];
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
-  const safeUrl = (u) => /^(https?:\/\/|assets\/)/.test(u || '') ? u : '#';
+  const safeUrl = (u) => /^(https?:\/\/|assets\/|research\/)/.test(u || '') ? u : '#';
+  const ext = (u) => /^https?:/.test(u || '') ? ' target="_blank" rel="noopener"' : '';
 
   let lang = 'ru', tab = 0;
+  { const first = TYPES.findIndex((ty) => C.research.some((r) => r.type === ty)); if (first > -1) tab = first; }
   try { const saved = localStorage.getItem('lang'); if (T[saved]) lang = saved; } catch (e) {}
 
   const topicName = (id) => { const t = C.topics.find((x) => x.id === id); return t ? t[lang] : ''; };
@@ -60,7 +62,7 @@
           <span class="card-kind">${esc(t.kinds[tab])}${r.topic ? ' · ' + esc(topicName(r.topic)) : ''}</span>
           <h3>${esc(r.placeholder ? t.cardTitle : r.title?.[lang])}</h3>
           <p>${esc(r.placeholder ? t.cardText : r.summary?.[lang])}</p>
-          ${r.url ? `<a href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener">${esc(t.more)} →</a>` : ''}
+          ${r.url ? `<a href="${esc(safeUrl(r.url))}"${ext(r.url)}>${esc(t.more)}${r.lang && r.lang !== lang ? ' (' + esc(t.inRu) + ')' : ''} →</a>` : ''}
         </div>
       </article>`).join('');
   }
