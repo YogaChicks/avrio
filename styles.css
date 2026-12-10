@@ -60,7 +60,8 @@ h1,h2,h3{font-family:'Geologica','Inter',sans-serif;color:var(--navy)}
 .tabs{display:flex;flex-wrap:wrap;gap:8px}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px}
 .card{background:#fff;border-radius:28px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 10px 30px rgba(0,48,70,.08)}
-.card-top{height:160px}
+.card-top{height:160px;position:relative}
+.card-credit{position:absolute;right:10px;bottom:8px;color:#fff;font-size:11px;opacity:.9;text-shadow:0 1px 2px rgba(0,0,0,.5)}
 .card-body{padding:24px;display:flex;flex-direction:column;gap:10px}
 .card-kind{font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--teal)}
 .card h3{margin:0;font-size:22px;line-height:1.25}

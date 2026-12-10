@@ -19,12 +19,13 @@ window.SITE_CONTENT = {
   //   title: { en: '...', el: '...', ru: '...' } }
   videos: [],
 
-  // Research. "type" is one of: cyprus, international. Example entry:
+  // Research. "type" is one of: cyprus, international. "image" and "imageCredit" are optional. Example entry:
   // { type: 'cyprus', topic: 'air', url: 'https://...',
   //   title: { en: '...', el: '...', ru: '...' },
   //   summary: { en: '...', el: '...', ru: '...' } }
   research: [
     { type: 'cyprus', topic: 'energy', url: 'research/solar-panels-cyprus-2026.html', lang: 'ru',
+      image: 'https://images.unsplash.com/photo-1658298775754-5839ffd434cc?auto=format&fit=crop&w=800&q=70', imageCredit: 'Photo: Soren H / Unsplash',
       title: {
         ru: 'Бытовая солнечная энергетика на Кипре: состояние на 2026 год',
         en: 'Household solar energy in Cyprus: the state of play in 2026',
