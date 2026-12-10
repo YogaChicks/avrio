@@ -8,7 +8,7 @@
       more:'Читать', inRu:'на русском', videoTitle:'Здесь будет название видео',
       about:'Платформа собирает информацию о зоозащите и экологии Кипра: местные и международные исследования, исследования нашей команды и видео об острых темах.' },
     en: { navTopics:'Topics', navResearch:'Research', navVideo:'Video', featured:'Featured video',
-      heroTitle:'It will all happen. Avrio.', watch:'Watch',
+      heroTitle:'All in good time. Avrio.', watch:'Watch',
       heroSub:'The title of the featured video goes here.',
       tabs:['Cyprus','International'], kinds:['CYPRUS','INTERNATIONAL'],
       cardTitle:'Study title goes here', cardText:'Short summary: what was studied, what was found and why it matters for Cyprus.',
