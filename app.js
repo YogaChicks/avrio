@@ -36,7 +36,8 @@
   const topicName = (id) => { const t = C.topics.find((x) => x.id === id); return t ? t[lang] : ''; };
 
   function renderVideos(t) {
-    const list = C.videos.length ? C.videos : ['fires','shooting','air','sterilisation','waste','energy','pollution'].map((id) => ({ topic: id, placeholder: true }));
+    const used = new Set(C.videos.map((v) => v.topic));
+    const list = C.videos.concat(['fires','shooting','air','sterilisation','waste','energy','pollution'].filter((id) => !used.has(id)).map((id) => ({ topic: id, placeholder: true })));
     document.getElementById('track').innerHTML = list.map((v, i) => {
       const bg = v.image ? `background-image:linear-gradient(0deg,rgba(0,48,70,.35),rgba(0,48,70,0)),url('${esc(safeUrl(v.image))}')` : `background:${GRADS[i % 3]}`;
       const title = v.placeholder ? t.videoTitle : (v.title?.[lang] || '');

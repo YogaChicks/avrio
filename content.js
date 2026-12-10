@@ -11,13 +11,22 @@ window.SITE_CONTENT = {
     { id: 'waste',         en: 'Waste',              el: 'Απορρίμματα',       ru: 'Мусор' },
     { id: 'fires',         en: 'Fires',              el: 'Πυρκαγιές',         ru: 'Пожары' },
     { id: 'shooting',      en: 'Shooting of animals', el: 'Πυροβολισμοί ζώων', ru: 'Стрельба в животных' },
-    { id: 'sterilisation', en: 'Cat sterilisation',  el: 'Στείρωση γατών',    ru: 'Стерилизация котов' }
+    { id: 'sterilisation', en: 'Cat sterilisation',  el: 'Στείρωση γατών',    ru: 'Стерилизация котов' },
+    { id: 'animals',       en: 'Animal protection',  el: 'Προστασία ζώων',    ru: 'Защита животных' }
   ],
 
   // Videos. Example entry:
   // { topic: 'fires', url: 'https://www.youtube.com/watch?v=...', image: 'assets/fires.jpg',
   //   title: { en: '...', el: '...', ru: '...' } }
-  videos: [],
+  videos: [
+    { topic: 'animals', url: 'https://youtube.com/shorts/EF9p-z-iGGU', image: 'https://i.ytimg.com/vi/EF9p-z-iGGU/hq2.jpg',
+      title: {
+        en: 'Cyprus Animal Law: Strong on Paper, Silent in Action',
+        el: 'Ο νόμος για τα ζώα στην Κύπρο: ισχυρός στα χαρτιά, σιωπηλός στην πράξη',
+        ru: 'Закон о животных на Кипре: строгий на бумаге, молчит на деле'
+      }
+    }
+  ],
 
   // Research. "type" is one of: cyprus, international. "image" and "imageCredit" are optional. Example entry:
   // { type: 'cyprus', topic: 'air', url: 'https://...',
