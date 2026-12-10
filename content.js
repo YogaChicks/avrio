@@ -19,7 +19,7 @@ window.SITE_CONTENT = {
   // { topic: 'fires', url: 'https://www.youtube.com/watch?v=...', image: 'assets/fires.jpg',
   //   title: { en: '...', el: '...', ru: '...' } }
   videos: [
-    { topic: 'animals', url: 'https://youtube.com/shorts/EF9p-z-iGGU', image: 'https://i.ytimg.com/vi/EF9p-z-iGGU/hq2.jpg',
+    { topic: 'animals', url: 'https://youtube.com/shorts/EF9p-z-iGGU', image: 'assets/dogs-shelter.jpg', imageCredit: 'Photo: Alin Luna / Unsplash',
       title: {
         en: 'Cyprus Animal Law: Strong on Paper, Silent in Action',
         el: 'Ο νόμος για τα ζώα στην Κύπρο: ισχυρός στα χαρτιά, σιωπηλός στην πράξη',

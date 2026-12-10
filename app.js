@@ -41,7 +41,7 @@
     document.getElementById('track').innerHTML = list.map((v, i) => {
       const bg = v.image ? `background-image:linear-gradient(0deg,rgba(0,48,70,.35),rgba(0,48,70,0)),url('${esc(safeUrl(v.image))}')` : `background:${GRADS[i % 3]}`;
       const title = v.placeholder ? t.videoTitle : (v.title?.[lang] || '');
-      const tag = `<div class="vthumb" style="${bg}"><span class="vtag">${esc(topicName(v.topic))}</span><svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="#fff" stroke-width="3"/><path d="M26 20 L46 32 L26 44 Z" fill="#fff"/></svg></div><span class="vtitle">${esc(title)}</span>`;
+      const tag = `<div class="vthumb" style="${bg}"><span class="vtag">${esc(topicName(v.topic))}</span><svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="#fff" stroke-width="3"/><path d="M26 20 L46 32 L26 44 Z" fill="#fff"/></svg></div><span class="vtitle">${esc(title)}</span>${v.imageCredit ? `<span class="vcredit">${esc(v.imageCredit)}</span>` : ''}`;
       return v.url ? `<a class="vcard" href="${esc(safeUrl(v.url))}" target="_blank" rel="noopener">${tag}</a>` : `<div class="vcard">${tag}</div>`;
     }).join('');
   }
