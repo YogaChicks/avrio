@@ -1,38 +1,40 @@
 {
   const T = {
-    ru: { navTopics:'Темы', navResearch:'Исследования', navVideo:'Видео', featured:'Главное видео',
+    ru: { navTopics:'Темы', navResearch:'Материалы', navVideo:'Видео', featured:'Главное видео',
       heroTitle:'Всё будет. Avrio.', watch:'Смотреть',
       heroSub:'Здесь будет название главного видео.',
-      tabs:['Кипр','Международные'], kinds:['КИПР','МЕЖДУНАРОДНОЕ'],
-      cardTitle:'Здесь будет название исследования', cardText:'Краткое изложение: что изучали, что нашли и почему это важно для Кипра.',
+      tabs:['Статьи','Исследования'], kinds:['СТАТЬЯ','ИССЛЕДОВАНИЕ'], regions:{cyprus:'Кипр',international:'Мир'}, langNames:{ru:'на русском',en:'на английском'},
+      cardTitle:'Здесь будет название материала', cardText:'Краткое изложение: что изучали, что нашли и почему это важно для Кипра.',
       more:'Читать', inRu:'на русском', videoTitle:'Здесь будет название видео',
       about:'Платформа собирает информацию о зоозащите и экологии Кипра: местные и международные исследования, исследования нашей команды и видео об острых темах.' },
-    en: { navTopics:'Topics', navResearch:'Research', navVideo:'Video', featured:'Featured video',
+    en: { navTopics:'Topics', navResearch:'Materials', navVideo:'Video', featured:'Featured video',
       heroTitle:'All in good time. Avrio.', watch:'Watch',
       heroSub:'The title of the featured video goes here.',
-      tabs:['Cyprus','International'], kinds:['CYPRUS','INTERNATIONAL'],
-      cardTitle:'Study title goes here', cardText:'Short summary: what was studied, what was found and why it matters for Cyprus.',
+      tabs:['Articles','Research'], kinds:['ARTICLE','RESEARCH'], regions:{cyprus:'Cyprus',international:'World'}, langNames:{ru:'in Russian',en:'in English'},
+      cardTitle:'Title goes here', cardText:'Short summary: what was studied, what was found and why it matters for Cyprus.',
       more:'Read', inRu:'in Russian', videoTitle:'Video title goes here',
       about:'The platform brings together information on animal protection and ecology in Cyprus: local and international research, our team’s research and videos on urgent issues.' },
-    el: { navTopics:'Θέματα', navResearch:'Έρευνες', navVideo:'Βίντεο', featured:'Κύριο βίντεο',
+    el: { navTopics:'Θέματα', navResearch:'Υλικό', navVideo:'Βίντεο', featured:'Κύριο βίντεο',
       heroTitle:'Όλα θα γίνουν. Avrio.', watch:'Δείτε',
       heroSub:'Εδώ θα μπει ο τίτλος του κύριου βίντεο.',
-      tabs:['Κύπρος','Διεθνείς'], kinds:['ΚΥΠΡΟΣ','ΔΙΕΘΝΗΣ'],
-      cardTitle:'Εδώ θα μπει ο τίτλος της έρευνας', cardText:'Σύντομη περίληψη: τι μελετήθηκε, τι βρέθηκε και γιατί έχει σημασία για την Κύπρο.',
+      tabs:['Άρθρα','Έρευνες'], kinds:['ΑΡΘΡΟ','ΕΡΕΥΝΑ'], regions:{cyprus:'Κύπρος',international:'Κόσμος'}, langNames:{ru:'στα ρωσικά',en:'στα αγγλικά'},
+      cardTitle:'Εδώ θα μπει ο τίτλος', cardText:'Σύντομη περίληψη: τι μελετήθηκε, τι βρέθηκε και γιατί έχει σημασία για την Κύπρο.',
       more:'Διαβάστε', inRu:'στα ρωσικά', videoTitle:'Εδώ θα μπει ο τίτλος του βίντεο',
       about:'Η πλατφόρμα συγκεντρώνει πληροφορίες για την προστασία των ζώων και την οικολογία της Κύπρου: τοπικές και διεθνείς έρευνες, έρευνες της ομάδας μας και βίντεο για επείγοντα θέματα.' }
   };
-  const C = window.SITE_CONTENT || { topics: [], videos: [], research: [] };
-  const TYPES = ['cyprus', 'international'];
+  const C = window.SITE_CONTENT || { topics: [], videos: [], materials: [] };
+  C.materials = C.materials || [];
+  const TYPES = ['article', 'research'];
   const GRADS = ['linear-gradient(135deg,#b9aef0 0%,#0c6b68 100%)','linear-gradient(135deg,#0d9c90 0%,#003046 100%)','linear-gradient(135deg,#0c6b68 0%,#003046 100%)'];
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
-  const safeUrl = (u) => /^(https?:\/\/|assets\/|research\/)/.test(u || '') ? u : '#';
+  const safeUrl = (u) => /^(https?:\/\/|assets\/|research\/|articles\/)/.test(u || '') ? u : '#';
   const ext = (u) => /^https?:/.test(u || '') ? ' target="_blank" rel="noopener"' : '';
 
   let lang = 'ru', tab = 0;
-  { const first = TYPES.findIndex((ty) => C.research.some((r) => r.type === ty)); if (first > -1) tab = first; }
+  { const first = TYPES.findIndex((ty) => C.materials.some((r) => r.kind === ty)); if (first > -1) tab = first; }
   try { const saved = localStorage.getItem('lang'); if (T[saved]) lang = saved; } catch (e) {}
 
+  const pickUrl = (u) => { if (!u) return null; if (typeof u === 'string') return { u, l: null }; for (const l of [lang, 'en', 'ru']) if (u[l]) return { u: u[l], l }; return null; };
   const topicName = (id) => { const t = C.topics.find((x) => x.id === id); return t ? t[lang] : ''; };
 
   function renderVideos(t) {
@@ -54,16 +56,16 @@
   function renderResearch(t) {
     document.getElementById('tabs').innerHTML = t.tabs.map((label, i) =>
       `<button class="pill${i === tab ? ' on' : ''}" data-tab="${i}">${esc(label)}</button>`).join('');
-    const items = C.research.filter((r) => r.type === TYPES[tab]);
+    const items = C.materials.filter((r) => r.kind === TYPES[tab]);
     const list = items.length ? items : [0, 1, 2].map(() => ({ placeholder: true }));
     document.getElementById('cards').innerHTML = list.map((r, i) => `
       <article class="card">
         <div class="card-top" style="${r.image ? `background:url('${esc(safeUrl(r.image))}') center/cover` : `background:${GRADS[i % 3]}`}">${r.imageCredit ? `<span class="card-credit">${esc(r.imageCredit)}</span>` : ''}</div>
         <div class="card-body">
-          <span class="card-kind">${esc(t.kinds[tab])}${r.topic ? ' · ' + esc(topicName(r.topic)) : ''}</span>
+          <span class="card-kind">${esc(t.kinds[tab])}${r.region ? ' · ' + esc(t.regions[r.region] || '') : ''}${r.topic ? ' · ' + esc(topicName(r.topic)) : ''}</span>
           <h3>${esc(r.placeholder ? t.cardTitle : r.title?.[lang])}</h3>
           <p>${esc(r.placeholder ? t.cardText : r.summary?.[lang])}</p>
-          ${r.url ? `<a href="${esc(safeUrl(r.url))}"${ext(r.url)}>${esc(t.more)}${r.lang && r.lang !== lang ? ' (' + esc(t.inRu) + ')' : ''} →</a>` : ''}
+          ${(() => { const p = pickUrl(r.url); return p ? `<a href="${esc(safeUrl(p.u))}"${ext(p.u)}>${esc(t.more)}${p.l && p.l !== lang ? ' (' + esc(t.langNames[p.l] || '') + ')' : ''} →</a>` : ''; })()}
         </div>
       </article>`).join('');
   }

@@ -93,3 +93,4 @@ h1,h2,h3{font-family:'Geologica','Inter',sans-serif;color:var(--navy)}
 .article th{background:var(--mint);color:var(--navy)}
 
 .vcredit{font-size:11px;opacity:.7;margin-top:-6px}
+.top-links{display:flex;gap:18px;flex-wrap:wrap}

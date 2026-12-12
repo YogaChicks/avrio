@@ -28,12 +28,23 @@ window.SITE_CONTENT = {
     }
   ],
 
-  // Research. "type" is one of: cyprus, international. "image" and "imageCredit" are optional. Example entry:
-  // { type: 'cyprus', topic: 'air', url: 'https://...',
-  //   title: { en: '...', el: '...', ru: '...' },
-  //   summary: { en: '...', el: '...', ru: '...' } }
-  research: [
-    { type: 'cyprus', topic: 'energy', url: 'research/solar-panels-cyprus-2026.html', lang: 'ru',
+  // Materials: articles and research. "kind": article | research; "region": cyprus | international.
+  // "url" can be one link, or one per language: { ru: '...', en: '...' }. "image" and "imageCredit" are optional.
+  materials: [
+    { kind: 'article', region: 'cyprus', topic: 'shooting',
+      url: { ru: 'articles/cat-shootings-cyprus.html', en: 'articles/cat-shootings-cyprus-en.html' },
+      title: {
+        ru: 'Расследование стрельбы по кошкам на Кипре',
+        en: 'Investigating Cat Shootings in Cyprus',
+        el: 'Έρευνα για τους πυροβολισμούς σε γάτες στην Κύπρο'
+      },
+      summary: {
+        ru: 'Кошек находят с пулями и дробью в теле, волонтёры передают полиции доказательства, но расследования не начинаются. Волонтёр Ольга Коробинцева прошла по следам нескольких случаев.',
+        en: 'Cats are found with bullets and pellets in their bodies, volunteers hand evidence to the police, yet no investigations begin. Volunteer Olga Korobintseva followed several cases.',
+        el: 'Γάτες βρίσκονται με σφαίρες και σκάγια στο σώμα τους, οι εθελοντές δίνουν στοιχεία στην αστυνομία, αλλά καμία έρευνα δεν ξεκινά. Η εθελόντρια Όλγα Κορομπίντσεβα ακολούθησε αρκετές υποθέσεις.'
+      }
+    },
+    { kind: 'research', region: 'cyprus', topic: 'energy', url: { ru: 'research/solar-panels-cyprus-2026.html' },
       image: 'assets/solar-panels.jpg', imageCredit: 'Photo: Soren H / Unsplash',
       title: {
         ru: 'Бытовая солнечная энергетика на Кипре: состояние на 2026 год',
