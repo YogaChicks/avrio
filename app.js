@@ -54,15 +54,14 @@
   }
 
   function renderResearch(t) {
-    document.getElementById('tabs').innerHTML = t.tabs.map((label, i) =>
-      `<button class="pill${i === tab ? ' on' : ''}" data-tab="${i}">${esc(label)}</button>`).join('');
-    const items = C.materials.filter((r) => r.kind === TYPES[tab]);
+    document.getElementById('tabs').innerHTML = '';
+    const items = C.materials;
     const list = items.length ? items : [0, 1, 2].map(() => ({ placeholder: true }));
     document.getElementById('cards').innerHTML = list.map((r, i) => `
       <article class="card">
         <div class="card-top" style="${r.image ? `background:url('${esc(safeUrl(r.image))}') ${esc(r.imagePos || 'center')}/cover` : `background:${GRADS[i % 3]}`}">${r.imageCredit ? `<span class="card-credit">${esc(r.imageCredit)}</span>` : ''}</div>
         <div class="card-body">
-          <span class="card-kind">${esc(t.kinds[tab])}${r.region ? ' · ' + esc(t.regions[r.region] || '') : ''}${r.topic ? ' · ' + esc(topicName(r.topic)) : ''}</span>
+          <span class="card-kind">${esc(r.placeholder ? '' : t.kinds[TYPES.indexOf(r.kind)] || '')}${r.region ? ' · ' + esc(t.regions[r.region] || '') : ''}${r.topic ? ' · ' + esc(topicName(r.topic)) : ''}</span>
           <h3>${esc(r.placeholder ? t.cardTitle : r.title?.[lang])}</h3>
           <p>${esc(r.placeholder ? t.cardText : r.summary?.[lang])}</p>
           ${(() => { const p = pickUrl(r.url); return p ? `<a href="${esc(safeUrl(p.u))}"${ext(p.u)}>${esc(t.more)}${p.l && p.l !== lang ? ' (' + esc(t.langNames[p.l] || '') + ')' : ''} →</a>` : ''; })()}

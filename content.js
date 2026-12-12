@@ -34,7 +34,7 @@ window.SITE_CONTENT = {
     { kind: 'article', region: 'cyprus', topic: 'shooting', image: 'assets/cat-shot.jpg', imagePos: 'center 30%',
       url: { ru: 'articles/cat-shootings-cyprus.html', en: 'articles/cat-shootings-cyprus-en.html' },
       title: {
-        ru: 'Расследование стрельбы по кошкам на Кипре',
+        ru: 'Расследование стрельбы по котам на Кипре',
         en: 'Investigating Cat Shootings in Cyprus',
         el: 'Έρευνα για τους πυροβολισμούς σε γάτες στην Κύπρο'
       },
