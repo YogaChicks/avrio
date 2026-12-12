@@ -26,6 +26,13 @@ window.SITE_CONTENT = {
         el: 'Ο νόμος για τα ζώα στην Κύπρο: ισχυρός στα χαρτιά, σιωπηλός στην πράξη',
         ru: 'Закон есть. Защиты нет'
       }
+    },
+    { topic: 'housing', url: 'assets/housing-energy-video.mp4', image: 'assets/housing-energy-video.jpg',
+      title: {
+        en: 'Housing and Electricity in Cyprus: The Numbers',
+        el: 'Στέγαση και ρεύμα στην Κύπρο: τα νούμερα',
+        ru: 'Жильё и электричество на Кипре: цифры'
+      }
     }
   ],
 
