@@ -27,7 +27,7 @@ window.SITE_CONTENT = {
         ru: 'Закон есть. Защиты нет'
       }
     },
-    { topic: 'housing', url: 'assets/housing-energy-video.mp4', image: 'assets/housing-energy-video.jpg',
+    { topic: 'housing', url: 'assets/housing-energy-video.mp4?v=2', image: 'assets/housing-energy-video.jpg',
       title: {
         en: 'Housing and Electricity in Cyprus: The Numbers',
         el: 'Στέγαση και ρεύμα στην Κύπρο: τα νούμερα',
