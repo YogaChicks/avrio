@@ -60,7 +60,7 @@
     const list = items.length ? items : [0, 1, 2].map(() => ({ placeholder: true }));
     document.getElementById('cards').innerHTML = list.map((r, i) => `
       <article class="card">
-        <div class="card-top" style="${r.image ? `background:url('${esc(safeUrl(r.image))}') center/cover` : `background:${GRADS[i % 3]}`}">${r.imageCredit ? `<span class="card-credit">${esc(r.imageCredit)}</span>` : ''}</div>
+        <div class="card-top" style="${r.image ? `background:url('${esc(safeUrl(r.image))}') ${esc(r.imagePos || 'center')}/cover` : `background:${GRADS[i % 3]}`}">${r.imageCredit ? `<span class="card-credit">${esc(r.imageCredit)}</span>` : ''}</div>
         <div class="card-body">
           <span class="card-kind">${esc(t.kinds[tab])}${r.region ? ' · ' + esc(t.regions[r.region] || '') : ''}${r.topic ? ' · ' + esc(topicName(r.topic)) : ''}</span>
           <h3>${esc(r.placeholder ? t.cardTitle : r.title?.[lang])}</h3>

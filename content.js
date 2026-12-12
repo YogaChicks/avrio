@@ -31,7 +31,7 @@ window.SITE_CONTENT = {
   // Materials: articles and research. "kind": article | research; "region": cyprus | international.
   // "url" can be one link, or one per language: { ru: '...', en: '...' }. "image" and "imageCredit" are optional.
   materials: [
-    { kind: 'article', region: 'cyprus', topic: 'shooting',
+    { kind: 'article', region: 'cyprus', topic: 'shooting', image: 'assets/cat-shot.jpg', imagePos: 'center 30%',
       url: { ru: 'articles/cat-shootings-cyprus.html', en: 'articles/cat-shootings-cyprus-en.html' },
       title: {
         ru: 'Расследование стрельбы по кошкам на Кипре',
