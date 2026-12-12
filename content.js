@@ -12,7 +12,8 @@ window.SITE_CONTENT = {
     { id: 'fires',         en: 'Fires',              el: 'Πυρκαγιές',         ru: 'Пожары' },
     { id: 'shooting',      en: 'Shooting of animals', el: 'Πυροβολισμοί ζώων', ru: 'Стрельба в животных' },
     { id: 'sterilisation', en: 'Cat sterilisation',  el: 'Στείρωση γατών',    ru: 'Стерилизация котов' },
-    { id: 'animals',       en: 'Animal protection',  el: 'Προστασία ζώων',    ru: 'Защита животных' }
+    { id: 'animals',       en: 'Animal protection',  el: 'Προστασία ζώων',    ru: 'Защита животных' },
+    { id: 'housing',       en: 'Housing',            el: 'Στέγαση',           ru: 'Жильё' }
   ],
 
   // Videos. Example entry:
@@ -44,17 +45,29 @@ window.SITE_CONTENT = {
         el: 'Γάτες βρίσκονται με σφαίρες και σκάγια στο σώμα τους, οι εθελοντές δίνουν στοιχεία στην αστυνομία, αλλά καμία έρευνα δεν ξεκινά. Η εθελόντρια Όλγα Κορομπίντσεβα ακολούθησε αρκετές υποθέσεις.'
       }
     },
-    { kind: 'research', region: 'cyprus', topic: 'energy', url: { ru: 'research/social-housing-energy-cyprus.html' },
+    { kind: 'research', region: 'cyprus', topic: 'housing', url: { ru: 'research/social-housing-cyprus.html' },
       image: 'assets/social-housing.jpg',
       title: {
-        ru: 'Социальное жильё и цена энергетики на Кипре: цифры',
-        en: 'Social housing and the cost of energy in Cyprus: the numbers',
-        el: 'Κοινωνική κατοικία και κόστος ενέργειας στην Κύπρο: τα νούμερα'
+        ru: 'Социальное жильё на Кипре и в Европе: цифры',
+        en: 'Social housing in Cyprus and Europe: the numbers',
+        el: 'Κοινωνική κατοικία στην Κύπρο και την Ευρώπη: τα νούμερα'
       },
       summary: {
-        ru: 'В Нидерландах социальное арендное жильё — 34% жилого фонда, на Кипре — 0%. Электричество для домохозяйств на Кипре более чем вдвое дороже, чем на Мальте. Цифры по жилью, ценам, квотам на выбросы и терминалу СПГ — с источниками.',
-        en: 'Social rental housing is 34% of the housing stock in the Netherlands and 0% in Cyprus. Household electricity in Cyprus costs more than twice as much as in Malta. Figures on housing, prices, emission allowances and the LNG terminal, with sources.',
-        el: 'Η κοινωνική ενοικιαζόμενη κατοικία είναι το 34% του οικιστικού αποθέματος στην Ολλανδία και 0% στην Κύπρο. Το ρεύμα για τα νοικοκυριά στην Κύπρο κοστίζει πάνω από διπλάσια από ό,τι στη Μάλτα. Στοιχεία για κατοικία, τιμές, δικαιώματα εκπομπών και τον τερματικό σταθμό LNG, με πηγές.'
+        ru: 'В ЕС социальное арендное жильё — в среднем 8% жилого фонда, в Нидерландах 34%, на Кипре 0%. Как выросли цены и аренда, кому тяжелее всего платить за жильё и что планирует государство.',
+        en: 'Social rental housing is on average 8% of the housing stock in the EU, 34% in the Netherlands and 0% in Cyprus. How prices and rents have grown, who struggles most with housing costs, and what the state plans.',
+        el: 'Η κοινωνική ενοικιαζόμενη κατοικία είναι κατά μέσο όρο το 8% του οικιστικού αποθέματος στην ΕΕ, 34% στην Ολλανδία και 0% στην Κύπρο. Πώς αυξήθηκαν τιμές και ενοίκια, ποιοι δυσκολεύονται περισσότερο και τι σχεδιάζει το κράτος.'
+      }
+    },
+    { kind: 'research', region: 'cyprus', topic: 'energy', url: { ru: 'research/electricity-cyprus-figures.html' },
+      title: {
+        ru: 'Электроэнергия на Кипре: цены, квоты и газ',
+        en: 'Electricity in Cyprus: prices, emission allowances and gas',
+        el: 'Ηλεκτρική ενέργεια στην Κύπρο: τιμές, δικαιώματα εκπομπών και φυσικό αέριο'
+      },
+      summary: {
+        ru: 'Электричество для домохозяйств на Кипре более чем вдвое дороже, чем на Мальте, которая перешла на газ в 2017 году. Цены, расходы на квоты CO₂, терминал СПГ и потерянная солнечная энергия — с источниками.',
+        en: 'Household electricity in Cyprus costs more than twice as much as in Malta, which switched to gas in 2017. Prices, CO₂ allowance costs, the LNG terminal and lost solar energy, with sources.',
+        el: 'Το ρεύμα για τα νοικοκυριά στην Κύπρο κοστίζει πάνω από διπλάσια από ό,τι στη Μάλτα, που πέρασε στο φυσικό αέριο το 2017. Τιμές, κόστος δικαιωμάτων CO₂, ο τερματικός σταθμός LNG και η χαμένη ηλιακή ενέργεια, με πηγές.'
       }
     },
     { kind: 'research', region: 'cyprus', topic: 'energy', url: { ru: 'research/solar-panels-cyprus-2026.html' },
