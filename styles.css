@@ -94,3 +94,9 @@ h1,h2,h3{font-family:'Geologica','Inter',sans-serif;color:var(--navy)}
 
 .vcredit{font-size:11px;opacity:.7;margin-top:-6px}
 .top-links{display:flex;gap:18px;flex-wrap:wrap}
+
+.kind-pill{display:inline-block;padding:3px 9px;border-radius:999px;color:#fff;margin-right:2px;letter-spacing:.06em}
+.card-article{background:#d7f9f4}
+.card-article .kind-pill{background:#0c6b68}
+.card-research{background:#fff}
+.card-research .kind-pill{background:#5b4bb7}
