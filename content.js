@@ -59,6 +59,7 @@ window.SITE_CONTENT = {
       }
     },
     { kind: 'research', region: 'cyprus', topic: 'energy', url: { ru: 'research/electricity-cyprus-figures.html' },
+      image: 'assets/power-lines.jpg', imageCredit: 'Photo: Matthew Henry / Unsplash',
       title: {
         ru: 'Электроэнергия на Кипре: цены, квоты и газ',
         en: 'Electricity in Cyprus: prices, emission allowances and gas',
