@@ -27,11 +27,11 @@ window.SITE_CONTENT = {
         ru: 'Закон есть. Защиты нет'
       }
     },
-    { topic: 'housing', url: 'assets/housing-energy-video.mp4?v=2', image: 'assets/housing-energy-video.jpg',
+    { topic: 'housing', url: 'https://youtu.be/-fTlwi-ZQjU', image: 'assets/housing-energy-video.jpg',
       title: {
-        en: 'Housing and Electricity in Cyprus: The Numbers',
-        el: 'Στέγαση και ρεύμα στην Κύπρο: τα νούμερα',
-        ru: 'Жильё и электричество на Кипре: цифры'
+        en: "It's not a fantasy, it's a dream",
+        el: 'Δεν είναι φαντασίωση, είναι όνειρο',
+        ru: 'Это не фантазия, это мечта'
       }
     }
   ],
