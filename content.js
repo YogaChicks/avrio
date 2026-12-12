@@ -44,6 +44,19 @@ window.SITE_CONTENT = {
         el: 'Γάτες βρίσκονται με σφαίρες και σκάγια στο σώμα τους, οι εθελοντές δίνουν στοιχεία στην αστυνομία, αλλά καμία έρευνα δεν ξεκινά. Η εθελόντρια Όλγα Κορομπίντσεβα ακολούθησε αρκετές υποθέσεις.'
       }
     },
+    { kind: 'research', region: 'cyprus', topic: 'energy', url: { ru: 'research/social-housing-energy-cyprus.html' },
+      image: 'assets/social-housing.jpg',
+      title: {
+        ru: 'Социальное жильё и цена энергетики на Кипре: цифры',
+        en: 'Social housing and the cost of energy in Cyprus: the numbers',
+        el: 'Κοινωνική κατοικία και κόστος ενέργειας στην Κύπρο: τα νούμερα'
+      },
+      summary: {
+        ru: 'В Нидерландах социальное арендное жильё — 34% жилого фонда, на Кипре — 0%. Электричество для домохозяйств на Кипре более чем вдвое дороже, чем на Мальте. Цифры по жилью, ценам, квотам на выбросы и терминалу СПГ — с источниками.',
+        en: 'Social rental housing is 34% of the housing stock in the Netherlands and 0% in Cyprus. Household electricity in Cyprus costs more than twice as much as in Malta. Figures on housing, prices, emission allowances and the LNG terminal, with sources.',
+        el: 'Η κοινωνική ενοικιαζόμενη κατοικία είναι το 34% του οικιστικού αποθέματος στην Ολλανδία και 0% στην Κύπρο. Το ρεύμα για τα νοικοκυριά στην Κύπρο κοστίζει πάνω από διπλάσια από ό,τι στη Μάλτα. Στοιχεία για κατοικία, τιμές, δικαιώματα εκπομπών και τον τερματικό σταθμό LNG, με πηγές.'
+      }
+    },
     { kind: 'research', region: 'cyprus', topic: 'energy', url: { ru: 'research/solar-panels-cyprus-2026.html' },
       image: 'assets/solar-panels.jpg', imageCredit: 'Photo: Soren H / Unsplash',
       title: {
