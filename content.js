@@ -53,6 +53,18 @@ window.SITE_CONTENT = {
   // Materials: articles and research. "kind": article | research; "region": cyprus | international.
   // "url" can be one link, or one per language: { ru: '...', en: '...' }. "image" and "imageCredit" are optional.
   materials: [
+    { kind: 'research', region: 'cyprus', topic: 'waste', url: { ru: 'research/waste-cyprus.html' },
+      title: {
+        ru: 'Мусор на Кипре: сколько выбрасываем и сколько перерабатываем',
+        en: 'Waste in Cyprus: how much we throw away and how much we recycle',
+        el: 'Απορρίμματα στην Κύπρο: πόσα πετάμε και πόσα ανακυκλώνουμε'
+      },
+      summary: {
+        ru: 'Кипр перерабатывает 15,8% бытовых отходов — меньше всех в ЕС, а две трети мусора уходит на свалку. Цифры Eurostat, цели ЕС и что меняется: Pay As You Throw, налог на захоронение, новый сортировочный завод.',
+        en: 'Cyprus recycles 15.8% of municipal waste — the lowest in the EU — and two thirds goes to landfill. Eurostat figures, EU targets and what is changing: Pay As You Throw, a landfill tax and a new sorting plant.',
+        el: 'Η Κύπρος ανακυκλώνει το 15,8% των αστικών αποβλήτων — το χαμηλότερο ποσοστό στην ΕΕ — και τα δύο τρίτα καταλήγουν σε χωματερές. Στοιχεία Eurostat, στόχοι της ΕΕ και τι αλλάζει.'
+      }
+    },
     { kind: 'article', region: 'cyprus', url: { ru: 'articles/ai-apps-cyprus.html' },
       title: {
         ru: 'AI-приложения для экологии, полезные на Кипре',
