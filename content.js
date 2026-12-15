@@ -33,6 +33,13 @@ window.SITE_CONTENT = {
         el: 'Δεν είναι φαντασίωση, είναι όνειρο',
         ru: 'Это не фантазия, это мечта'
       }
+    },
+    { topic: 'fires', url: 'assets/fire-limassol-draft.mp4', image: 'assets/fire-limassol-draft.jpg',
+      title: {
+        en: 'A year after the Limassol fire',
+        el: 'Ένα χρόνο μετά τη φωτιά στη Λεμεσό',
+        ru: 'Год после пожара в Лимассоле'
+      }
     }
   ],
 
