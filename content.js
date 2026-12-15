@@ -34,7 +34,7 @@ window.SITE_CONTENT = {
         ru: 'Это не фантазия, это мечта'
       }
     },
-    { topic: 'fires', url: 'assets/fire-limassol-draft.mp4?v=2', image: 'assets/fire-limassol-draft.jpg?v=2', imageCredit: 'Photo: Conservation Commons / Unsplash',
+    { topic: 'fires', url: { ru: 'assets/fire-limassol-ru.mp4', en: 'assets/fire-limassol-en.mp4' }, image: 'assets/fire-limassol-draft.jpg?v=2', imageCredit: 'Photo: Conservation Commons / Unsplash',
       title: {
         en: 'A year after the Limassol fire',
         el: 'Ένα χρόνο μετά τη φωτιά στη Λεμεσό',
