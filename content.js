@@ -39,6 +39,18 @@ window.SITE_CONTENT = {
   // Materials: articles and research. "kind": article | research; "region": cyprus | international.
   // "url" can be one link, or one per language: { ru: '...', en: '...' }. "image" and "imageCredit" are optional.
   materials: [
+    { kind: 'article', region: 'cyprus', url: { ru: 'articles/cyprus-concerns-2026.html' },
+      title: {
+        ru: 'Что беспокоит жителей Кипра',
+        en: 'What worries people in Cyprus',
+        el: 'Τι απασχολεί τους κατοίκους της Κύπρου'
+      },
+      summary: {
+        ru: 'Цены, жильё, миграция и здоровье: главные проблемы по опросам Eurobarometer 2026 года. И почему экологии нет в первой пятёрке, хотя тревога о климате на Кипре выше, чем в среднем по ЕС.',
+        en: 'Prices, housing, migration and health: the top concerns in the 2026 Eurobarometer surveys. And why the environment is missing from the top five, even though climate worries in Cyprus are above the EU average.',
+        el: 'Τιμές, στέγαση, μετανάστευση και υγεία: οι κύριες ανησυχίες στις έρευνες Ευρωβαρόμετρου του 2026. Και γιατί το περιβάλλον λείπει από την πρώτη πεντάδα, αν και η ανησυχία για το κλίμα στην Κύπρο είναι πάνω από τον μέσο όρο της ΕΕ.'
+      }
+    },
     { kind: 'article', region: 'cyprus', topic: 'shooting', image: 'assets/cat-shot.jpg', imagePos: 'center 30%',
       url: { ru: 'articles/cat-shootings-cyprus.html', en: 'articles/cat-shootings-cyprus-en.html' },
       title: {
