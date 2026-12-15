@@ -39,7 +39,7 @@ window.SITE_CONTENT = {
   // Materials: articles and research. "kind": article | research; "region": cyprus | international.
   // "url" can be one link, or one per language: { ru: '...', en: '...' }. "image" and "imageCredit" are optional.
   materials: [
-    { kind: 'article', region: 'cyprus', url: { ru: 'articles/cyprus-concerns-2026.html' },
+    { kind: 'research', region: 'cyprus', url: { ru: 'research/cyprus-concerns-2026.html' },
       title: {
         ru: 'Что беспокоит жителей Кипра',
         en: 'What worries people in Cyprus',
