@@ -67,7 +67,7 @@ window.SITE_CONTENT = {
       }
     },
     { kind: 'research', region: 'cyprus', topic: 'housing', url: { ru: 'research/earthquakes-buildings-cyprus.html' },
-      image: 'assets/city-buildings.jpg', imageCredit: 'Photo: Athina Vrikki / Unsplash',
+      image: 'assets/city-buildings.jpg?v=2', imageCredit: 'Photo: Athina Vrikki / Unsplash',
       title: {
         ru: 'Высотки и землетрясения: насколько безопасны дома на Кипре',
         en: 'High-rises and earthquakes: how safe are buildings in Cyprus',
