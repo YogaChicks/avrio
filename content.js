@@ -40,6 +40,13 @@ window.SITE_CONTENT = {
         el: 'Ένα χρόνο μετά τη φωτιά στη Λεμεσό',
         ru: 'Год после пожара в Лимассоле'
       }
+    },
+    { topic: 'shooting', url: 'assets/cat-shootings-video.mp4', image: 'assets/cat-shootings-video.jpg',
+      title: {
+        en: 'Silence after the shot',
+        el: 'Σιωπή μετά τον πυροβολισμό',
+        ru: 'Молчание после выстрела'
+      }
     }
   ],
 
