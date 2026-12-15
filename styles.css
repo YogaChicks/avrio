@@ -102,3 +102,9 @@ h1,h2,h3{font-family:'Geologica','Inter',sans-serif;color:var(--navy)}
 .card-article .kind-pill{background:#0c6b68}
 .card-research{background:#fff}
 .card-research .kind-pill{background:#5b4bb7}
+
+.card-body{flex:1}
+.card-langs{margin-top:auto;display:flex;gap:8px;justify-content:flex-end;padding-top:6px}
+.card a.lang-badge{font-size:13px;font-weight:700;letter-spacing:.04em;padding:5px 11px;border-radius:999px;border:1.5px solid var(--teal);color:var(--teal);text-decoration:none;line-height:1}
+.card a.lang-badge:hover{background:var(--teal);color:#fff}
+.card a.lang-badge.on{background:var(--teal);color:#fff}

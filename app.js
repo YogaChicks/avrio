@@ -66,7 +66,7 @@
           <span class="card-kind">${r.placeholder ? '' : `<span class="kind-pill">${esc(t.kinds[TYPES.indexOf(r.kind)] || '')}</span>`}${r.region ? ' · ' + esc(t.regions[r.region] || '') : ''}${r.topic ? ' · ' + esc(topicName(r.topic)) : ''}</span>
           <h3>${esc(r.placeholder ? t.cardTitle : r.title?.[lang])}</h3>
           <p>${esc(r.placeholder ? t.cardText : r.summary?.[lang])}</p>
-          ${(() => { const p = pickUrl(r.url); return p ? `<a href="${esc(safeUrl(p.u))}"${ext(p.u)}>${esc(t.more)}${p.l && p.l !== lang ? ' (' + esc(t.langNames[p.l] || '') + ')' : ''} →</a>` : ''; })()}
+          ${(() => { if (!r.url) return ''; const u = typeof r.url === 'string' ? { ru: r.url } : r.url; const ls = ['el', 'en', 'ru'].filter((l) => u[l]); return ls.length ? `<div class="card-langs">${ls.map((l) => `<a class="lang-badge${l === lang ? ' on' : ''}" href="${esc(safeUrl(u[l]))}"${ext(u[l])}>${l.toUpperCase()}</a>`).join('')}</div>` : ''; })()}
         </div>
       </article>`).join('');
   }
