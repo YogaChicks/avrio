@@ -53,7 +53,7 @@ window.SITE_CONTENT = {
   // Materials: articles and research. "kind": article | research; "region": cyprus | international.
   // "url" can be one link, or one per language: { ru: '...', en: '...' }. "image" and "imageCredit" are optional.
   materials: [
-    { kind: 'article', region: 'cyprus', url: { ru: 'articles/ai-apps-cyprus.html' },
+    { kind: 'article', region: 'cyprus', url: { ru: 'articles/ai-apps-cyprus.html', en: 'articles/ai-apps-cyprus-en.html', el: 'articles/ai-apps-cyprus-el.html' },
       image: 'assets/ai-trees.jpg', imageCredit: 'Photo: Irsyad Rifqi / Unsplash',
       title: {
         ru: 'AI-приложения для экологии, полезные на Кипре',
@@ -66,7 +66,7 @@ window.SITE_CONTENT = {
         el: 'Δωρεάν εφαρμογές που αναγνωρίζουν φυτά και πουλιά, βοηθούν στην παρακολούθηση επικίνδυνων κουνουπιών και δείχνουν την ποιότητα του αέρα.'
       }
     },
-    { kind: 'research', region: 'cyprus', topic: 'housing', url: { ru: 'research/earthquakes-buildings-cyprus.html' },
+    { kind: 'research', region: 'cyprus', topic: 'housing', url: { ru: 'research/earthquakes-buildings-cyprus.html', en: 'research/earthquakes-buildings-cyprus-en.html', el: 'research/earthquakes-buildings-cyprus-el.html' },
       image: 'assets/city-buildings.jpg?v=2', imageCredit: 'Photo: Athina Vrikki / Unsplash',
       title: {
         ru: 'Высотки и землетрясения: насколько безопасны дома на Кипре',
@@ -79,7 +79,7 @@ window.SITE_CONTENT = {
         el: 'Οι νέοι πύργοι ακολουθούν τους ευρωπαϊκούς αντισεισμικούς κανονισμούς· ο κύριος κίνδυνος είναι τα παλαιότερα κτίρια πριν από το 1994. Τι γνωρίζουμε και τι μπορούν να κάνουν οι κάτοικοι.'
       }
     },
-    { kind: 'research', region: 'cyprus', topic: 'waste', url: { ru: 'research/waste-cyprus.html' },
+    { kind: 'research', region: 'cyprus', topic: 'waste', url: { ru: 'research/waste-cyprus.html', en: 'research/waste-cyprus-en.html', el: 'research/waste-cyprus-el.html' },
       image: 'assets/waste-bins.jpg', imageCredit: 'Photo: Gabriela / Unsplash',
       title: {
         ru: 'Мусор на Кипре: сколько выбрасываем и сколько перерабатываем',
@@ -92,7 +92,7 @@ window.SITE_CONTENT = {
         el: 'Η Κύπρος ανακυκλώνει το 15,8% των αστικών αποβλήτων — το χαμηλότερο ποσοστό στην ΕΕ — και τα δύο τρίτα καταλήγουν σε χωματερές. Στοιχεία Eurostat, στόχοι της ΕΕ και τι αλλάζει.'
       }
     },
-    { kind: 'research', region: 'cyprus', url: { ru: 'research/cyprus-concerns-2026.html' },
+    { kind: 'research', region: 'cyprus', url: { ru: 'research/cyprus-concerns-2026.html', en: 'research/cyprus-concerns-2026-en.html', el: 'research/cyprus-concerns-2026-el.html' },
       image: 'assets/family-beach.jpg', imageCredit: 'Photo: Natalya Zaritskaya / Unsplash',
       title: {
         ru: 'Что беспокоит жителей Кипра',
@@ -106,7 +106,7 @@ window.SITE_CONTENT = {
       }
     },
     { kind: 'article', region: 'cyprus', topic: 'shooting', image: 'assets/cat-shot.jpg', imagePos: 'center 30%',
-      url: { ru: 'articles/cat-shootings-cyprus.html', en: 'articles/cat-shootings-cyprus-en.html' },
+      url: { ru: 'articles/cat-shootings-cyprus.html', en: 'articles/cat-shootings-cyprus-en.html', el: 'articles/cat-shootings-cyprus-el.html' },
       title: {
         ru: 'Расследование стрельбы по котам на Кипре',
         en: 'Investigating Cat Shootings in Cyprus',
@@ -118,7 +118,7 @@ window.SITE_CONTENT = {
         el: 'Γάτες βρίσκονται με σφαίρες και σκάγια στο σώμα τους, οι εθελοντές δίνουν στοιχεία στην αστυνομία, αλλά καμία έρευνα δεν ξεκινά. Η εθελόντρια Όλγα Κορομπίντσεβα ακολούθησε αρκετές υποθέσεις.'
       }
     },
-    { kind: 'research', region: 'cyprus', topic: 'housing', url: { ru: 'research/social-housing-cyprus.html' },
+    { kind: 'research', region: 'cyprus', topic: 'housing', url: { ru: 'research/social-housing-cyprus.html', en: 'research/social-housing-cyprus-en.html', el: 'research/social-housing-cyprus-el.html' },
       image: 'assets/social-housing.jpg',
       title: {
         ru: 'Социальное жильё на Кипре и в Европе: цифры',
@@ -131,7 +131,7 @@ window.SITE_CONTENT = {
         el: 'Η κοινωνική ενοικιαζόμενη κατοικία είναι κατά μέσο όρο το 8% του οικιστικού αποθέματος στην ΕΕ, 34% στην Ολλανδία και 0% στην Κύπρο. Πώς αυξήθηκαν τιμές και ενοίκια, ποιοι δυσκολεύονται περισσότερο και τι σχεδιάζει το κράτος.'
       }
     },
-    { kind: 'research', region: 'cyprus', topic: 'energy', url: { ru: 'research/electricity-cyprus-figures.html' },
+    { kind: 'research', region: 'cyprus', topic: 'energy', url: { ru: 'research/electricity-cyprus-figures.html', en: 'research/electricity-cyprus-figures-en.html', el: 'research/electricity-cyprus-figures-el.html' },
       image: 'assets/power-lines.jpg', imageCredit: 'Photo: Matthew Henry / Unsplash',
       title: {
         ru: 'Электроэнергия на Кипре: цены, квоты и газ',
@@ -144,7 +144,7 @@ window.SITE_CONTENT = {
         el: 'Το ρεύμα για τα νοικοκυριά στην Κύπρο κοστίζει πάνω από διπλάσια από ό,τι στη Μάλτα, που πέρασε στο φυσικό αέριο το 2017. Τιμές, κόστος δικαιωμάτων CO₂, ο τερματικός σταθμός LNG και η χαμένη ηλιακή ενέργεια, με πηγές.'
       }
     },
-    { kind: 'research', region: 'cyprus', topic: 'energy', url: { ru: 'research/solar-panels-cyprus-2026.html' },
+    { kind: 'research', region: 'cyprus', topic: 'energy', url: { ru: 'research/solar-panels-cyprus-2026.html', en: 'research/solar-panels-cyprus-2026-en.html', el: 'research/solar-panels-cyprus-2026-el.html' },
       image: 'assets/solar-panels.jpg', imageCredit: 'Photo: Soren H / Unsplash',
       title: {
         ru: 'Бытовая солнечная энергетика на Кипре: состояние на 2026 год',
@@ -157,7 +157,7 @@ window.SITE_CONTENT = {
         el: 'Τον Ιανουάριο–Μάιο 2026 το δίκτυο δεν απορρόφησε περίπου το 65% της δυνητικής ηλιακής παραγωγής. Γιατί συμβαίνει, τι έγινε με τις πιστώσεις, αν αποσβένεται μια οικιακή μπαταρία και τι μπορούν να κάνουν οι ιδιοκτήτες τώρα.'
       }
     },
-    { kind: 'article', region: 'cyprus', topic: 'sterilisation', url: { ru: 'articles/neutering-stray-cats-cyprus.html', en: 'articles/neutering-stray-cats-cyprus-en.html' },
+    { kind: 'article', region: 'cyprus', topic: 'sterilisation', url: { ru: 'articles/neutering-stray-cats-cyprus.html', en: 'articles/neutering-stray-cats-cyprus-en.html', el: 'articles/neutering-stray-cats-cyprus-el.html' },
       image: 'assets/cat-bench.jpg', imageCredit: 'Photo: Javid Bunyadzade / Unsplash',
       title: {
         ru: 'Стерилизация уличных кошек на Кипре: вопросы и ответы',

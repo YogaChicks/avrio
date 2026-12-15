@@ -64,9 +64,9 @@
         <div class="card-top" style="${r.image ? `background:url('${esc(safeUrl(r.image))}') ${esc(r.imagePos || 'center')}/cover` : `background:${GRADS[i % 3]}`}">${r.imageCredit ? `<span class="card-credit">${esc(r.imageCredit)}</span>` : ''}</div>
         <div class="card-body">
           <span class="card-kind">${r.placeholder ? '' : `<span class="kind-pill">${esc(t.kinds[TYPES.indexOf(r.kind)] || '')}</span>`}${r.region ? ' · ' + esc(t.regions[r.region] || '') : ''}${r.topic ? ' · ' + esc(topicName(r.topic)) : ''}</span>
-          <h3>${esc(r.placeholder ? t.cardTitle : r.title?.[lang])}</h3>
+          <h3>${r.url ? `<a class="card-link" href="${esc(safeUrl(pickUrl(r.url).u))}"${ext(pickUrl(r.url).u)}>${esc(r.title?.[lang])}</a>` : esc(r.placeholder ? t.cardTitle : r.title?.[lang])}</h3>
           <p>${esc(r.placeholder ? t.cardText : r.summary?.[lang])}</p>
-          ${(() => { if (!r.url) return ''; const u = typeof r.url === 'string' ? { ru: r.url } : r.url; const ls = ['el', 'en', 'ru'].filter((l) => u[l]); return ls.length ? `<div class="card-langs">${ls.map((l) => `<a class="lang-badge${l === lang ? ' on' : ''}" href="${esc(safeUrl(u[l]))}"${ext(u[l])}>${l.toUpperCase()}</a>`).join('')}</div>` : ''; })()}
+          ${(() => { if (!r.url) return ''; const u = typeof r.url === 'string' ? { ru: r.url } : r.url; const ls = ['ru', 'en', 'el'].filter((l) => u[l] && l !== lang); return ls.length ? `<div class="card-langs">${ls.map((l) => `<a class="lang-badge" href="${esc(safeUrl(u[l]))}"${ext(u[l])}>${l.toUpperCase()}</a>`).join('')}</div>` : ''; })()}
         </div>
       </article>`).join('');
   }
