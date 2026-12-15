@@ -67,6 +67,7 @@ window.SITE_CONTENT = {
       }
     },
     { kind: 'research', region: 'cyprus', topic: 'housing', url: { ru: 'research/earthquakes-buildings-cyprus.html' },
+      image: 'assets/city-buildings.jpg', imageCredit: 'Photo: Athina Vrikki / Unsplash',
       title: {
         ru: 'Высотки и землетрясения: насколько безопасны дома на Кипре',
         en: 'High-rises and earthquakes: how safe are buildings in Cyprus',
@@ -79,6 +80,7 @@ window.SITE_CONTENT = {
       }
     },
     { kind: 'research', region: 'cyprus', topic: 'waste', url: { ru: 'research/waste-cyprus.html' },
+      image: 'assets/waste-bins.jpg', imageCredit: 'Photo: Gabriela / Unsplash',
       title: {
         ru: 'Мусор на Кипре: сколько выбрасываем и сколько перерабатываем',
         en: 'Waste in Cyprus: how much we throw away and how much we recycle',
