@@ -39,6 +39,8 @@ h1,h2,h3{font-family:'Geologica','Inter',sans-serif;color:var(--navy)}
 .video-band .big{padding:0 clamp(20px,3vw,40px) 18px;font-size:clamp(28px,3vw,40px)}
 .video-band{display:flex;flex-direction:column}
 .track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 clamp(20px,3vw,40px) 8px;scroll-padding-left:clamp(20px,3vw,40px)}
+.track{scrollbar-width:none;-ms-overflow-style:none}
+.track::-webkit-scrollbar{display:none}
 .vcard{flex:none;width:clamp(220px,22vw,320px);scroll-snap-align:start;display:flex;flex-direction:column;gap:10px;color:#fff;text-decoration:none}
 .vthumb{aspect-ratio:16/10;border-radius:20px;display:flex;align-items:flex-end;justify-content:space-between;padding:14px;box-shadow:0 18px 40px rgba(0,0,0,.25);background-size:cover;background-position:center}
 .vtag{background:rgba(255,255,255,.92);color:var(--navy);font-weight:700;font-size:13px;padding:6px 12px;border-radius:999px}
