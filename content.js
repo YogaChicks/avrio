@@ -39,6 +39,18 @@ window.SITE_CONTENT = {
   // Materials: articles and research. "kind": article | research; "region": cyprus | international.
   // "url" can be one link, or one per language: { ru: '...', en: '...' }. "image" and "imageCredit" are optional.
   materials: [
+    { kind: 'article', region: 'cyprus', url: { ru: 'articles/ai-apps-cyprus.html' },
+      title: {
+        ru: 'AI-приложения для экологии, полезные на Кипре',
+        en: 'AI apps for nature that are useful in Cyprus',
+        el: 'Εφαρμογές AI για τη φύση, χρήσιμες στην Κύπρο'
+      },
+      summary: {
+        ru: 'Бесплатные приложения, которые узнают растения и птиц, помогают следить за опасными комарами и показывают качество воздуха.',
+        en: 'Free apps that identify plants and birds, help track dangerous mosquitoes and show air quality.',
+        el: 'Δωρεάν εφαρμογές που αναγνωρίζουν φυτά και πουλιά, βοηθούν στην παρακολούθηση επικίνδυνων κουνουπιών και δείχνουν την ποιότητα του αέρα.'
+      }
+    },
     { kind: 'research', region: 'cyprus', url: { ru: 'research/cyprus-concerns-2026.html' },
       title: {
         ru: 'Что беспокоит жителей Кипра',
