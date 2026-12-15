@@ -6,21 +6,21 @@
       tabs:['Статьи','Исследования'], kinds:['СТАТЬЯ','ИССЛЕДОВАНИЕ'], regions:{cyprus:'Кипр',international:'Мир'}, langNames:{ru:'на русском',en:'на английском'},
       cardTitle:'Здесь будет название материала', cardText:'Краткое изложение: что изучали, что нашли и почему это важно для Кипра.',
       more:'Читать', inRu:'на русском', videoTitle:'Здесь будет название видео',
-      about:'Платформа собирает информацию о зоозащите и экологии Кипра: местные и международные исследования, исследования нашей команды и видео об острых темах.' },
+      about:'Платформа о жизни на Кипре: инициативы и стартапы, местные и международные исследования, исследования нашей команды и видео об острых темах. Особое внимание — экологии.' },
     en: { navTopics:'Topics', navResearch:'Materials', navVideo:'Video', featured:'Featured video',
       heroTitle:'All in good time. Avrio.', watch:'Watch',
       heroSub:"It's not a fantasy, it's a dream",
       tabs:['Articles','Research'], kinds:['ARTICLE','RESEARCH'], regions:{cyprus:'Cyprus',international:'World'}, langNames:{ru:'in Russian',en:'in English'},
       cardTitle:'Title goes here', cardText:'Short summary: what was studied, what was found and why it matters for Cyprus.',
       more:'Read', inRu:'in Russian', videoTitle:'Video title goes here',
-      about:'The platform brings together information on animal protection and ecology in Cyprus: local and international research, our team’s research and videos on urgent issues.' },
+      about:'A platform about life in Cyprus: initiatives and startups, local and international research, our team’s own research and videos on pressing issues, with a special focus on the environment.' },
     el: { navTopics:'Θέματα', navResearch:'Υλικό', navVideo:'Βίντεο', featured:'Κύριο βίντεο',
       heroTitle:'Όλα θα γίνουν. Avrio.', watch:'Δείτε',
       heroSub:"It's not a fantasy, it's a dream",
       tabs:['Άρθρα','Έρευνες'], kinds:['ΑΡΘΡΟ','ΕΡΕΥΝΑ'], regions:{cyprus:'Κύπρος',international:'Κόσμος'}, langNames:{ru:'στα ρωσικά',en:'στα αγγλικά'},
       cardTitle:'Εδώ θα μπει ο τίτλος', cardText:'Σύντομη περίληψη: τι μελετήθηκε, τι βρέθηκε και γιατί έχει σημασία για την Κύπρο.',
       more:'Διαβάστε', inRu:'στα ρωσικά', videoTitle:'Εδώ θα μπει ο τίτλος του βίντεο',
-      about:'Η πλατφόρμα συγκεντρώνει πληροφορίες για την προστασία των ζώων και την οικολογία της Κύπρου: τοπικές και διεθνείς έρευνες, έρευνες της ομάδας μας και βίντεο για επείγοντα θέματα.' }
+      about:'Μια πλατφόρμα για τη ζωή στην Κύπρο: πρωτοβουλίες και νεοφυείς επιχειρήσεις, τοπικές και διεθνείς έρευνες, έρευνες της ομάδας μας και βίντεο για επίκαιρα ζητήματα, με ιδιαίτερη έμφαση στο περιβάλλον.' }
   };
   const C = window.SITE_CONTENT || { topics: [], videos: [], materials: [] };
   C.materials = C.materials || [];
