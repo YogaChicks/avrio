@@ -53,18 +53,6 @@ window.SITE_CONTENT = {
   // Materials: articles and research. "kind": article | research; "region": cyprus | international.
   // "url" can be one link, or one per language: { ru: '...', en: '...' }. "image" and "imageCredit" are optional.
   materials: [
-    { kind: 'research', region: 'cyprus', url: { ru: 'research/education-quality-cyprus.html' },
-      title: {
-        ru: 'Качество школьного образования на Кипре: что показывает PISA 2025',
-        en: 'School education quality in Cyprus: what PISA 2025 shows',
-        el: 'Η ποιότητα της σχολικής εκπαίδευσης στην Κύπρο: τι δείχνει το PISA 2025'
-      },
-      summary: {
-        ru: 'Кипр тратит на образование больше большинства стран ЕС, но школьники отстают от европейских сверстников на 50–80 баллов PISA. Почему так, что говорят сами ученики и что делается.',
-        en: 'Cyprus spends more on education than most EU countries, yet its pupils trail their European peers by 50–80 PISA points. Why, what pupils themselves say, and what is being done.',
-        el: 'Η Κύπρος δαπανά για την εκπαίδευση περισσότερα από τις περισσότερες χώρες της ΕΕ, όμως οι μαθητές υστερούν κατά 50–80 μονάδες PISA. Γιατί, τι λένε οι ίδιοι οι μαθητές και τι γίνεται.'
-      }
-    },
     { kind: 'research', region: 'cyprus', topic: 'waste', url: { ru: 'research/waste-cyprus.html' },
       title: {
         ru: 'Мусор на Кипре: сколько выбрасываем и сколько перерабатываем',
