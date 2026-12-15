@@ -53,6 +53,18 @@ window.SITE_CONTENT = {
   // Materials: articles and research. "kind": article | research; "region": cyprus | international.
   // "url" can be one link, or one per language: { ru: '...', en: '...' }. "image" and "imageCredit" are optional.
   materials: [
+    { kind: 'research', region: 'cyprus', topic: 'housing', url: { ru: 'research/earthquakes-buildings-cyprus.html' },
+      title: {
+        ru: 'Высотки и землетрясения: насколько безопасны дома на Кипре',
+        en: 'High-rises and earthquakes: how safe are buildings in Cyprus',
+        el: 'Ουρανοξύστες και σεισμοί: πόσο ασφαλή είναι τα κτίρια στην Κύπρο'
+      },
+      summary: {
+        ru: 'Новые башни строят по европейским сейсмическим нормам, а главный риск — старые дома, построенные до 1994 года. Что известно, аварийные здания Лимассола и что делать жителям.',
+        en: 'New towers follow European seismic codes; the main risk lies in older buildings put up before 1994. What is known, Limassol’s unsafe buildings and what residents can do.',
+        el: 'Οι νέοι πύργοι ακολουθούν τους ευρωπαϊκούς αντισεισμικούς κανονισμούς· ο κύριος κίνδυνος είναι τα παλαιότερα κτίρια πριν από το 1994. Τι γνωρίζουμε και τι μπορούν να κάνουν οι κάτοικοι.'
+      }
+    },
     { kind: 'research', region: 'cyprus', topic: 'waste', url: { ru: 'research/waste-cyprus.html' },
       title: {
         ru: 'Мусор на Кипре: сколько выбрасываем и сколько перерабатываем',
