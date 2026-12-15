@@ -46,18 +46,6 @@ window.SITE_CONTENT = {
   // Materials: articles and research. "kind": article | research; "region": cyprus | international.
   // "url" can be one link, or one per language: { ru: '...', en: '...' }. "image" and "imageCredit" are optional.
   materials: [
-    { kind: 'article', region: 'cyprus', topic: 'sterilisation', url: { ru: 'articles/neutering-stray-cats-cyprus.html', en: 'articles/neutering-stray-cats-cyprus-en.html' },
-      title: {
-        ru: 'Стерилизация уличных кошек на Кипре: вопросы и ответы',
-        en: 'Neutering stray cats in Cyprus: questions and answers',
-        el: 'Στείρωση αδέσποτων γατών στην Κύπρο: ερωτήσεις και απαντήσεις'
-      },
-      summary: {
-        ru: 'Сколько стоит стерилизация, как попасть в государственную программу, как поймать пугливую кошку и ухаживать за ней после операции.',
-        en: 'What neutering costs, how to join the government programme, how to catch a fearful cat and care for it after surgery.',
-        el: 'Πόσο κοστίζει η στείρωση, πώς να συμμετάσχετε στο κρατικό πρόγραμμα, πώς να πιάσετε μια φοβισμένη γάτα και να τη φροντίσετε μετά την επέμβαση.'
-      }
-    },
     { kind: 'article', region: 'cyprus', url: { ru: 'articles/ai-apps-cyprus.html' },
       title: {
         ru: 'AI-приложения для экологии, полезные на Кипре',
@@ -132,6 +120,18 @@ window.SITE_CONTENT = {
         ru: 'В январе–мае 2026 года сеть не приняла около 65% возможной солнечной выработки. Разбираем, почему так происходит, что случилось с накопленными кредитами, окупается ли домашняя батарея и что владелец может сделать сейчас.',
         en: 'In January–May 2026 the grid did not take about 65% of possible solar output. Why this happens, what happened to stored credits, whether a home battery pays off, and what owners can do now.',
         el: 'Τον Ιανουάριο–Μάιο 2026 το δίκτυο δεν απορρόφησε περίπου το 65% της δυνητικής ηλιακής παραγωγής. Γιατί συμβαίνει, τι έγινε με τις πιστώσεις, αν αποσβένεται μια οικιακή μπαταρία και τι μπορούν να κάνουν οι ιδιοκτήτες τώρα.'
+      }
+    },
+    { kind: 'article', region: 'cyprus', topic: 'sterilisation', url: { ru: 'articles/neutering-stray-cats-cyprus.html', en: 'articles/neutering-stray-cats-cyprus-en.html' },
+      title: {
+        ru: 'Стерилизация уличных кошек на Кипре: вопросы и ответы',
+        en: 'Neutering stray cats in Cyprus: questions and answers',
+        el: 'Στείρωση αδέσποτων γατών στην Κύπρο: ερωτήσεις και απαντήσεις'
+      },
+      summary: {
+        ru: 'Сколько стоит стерилизация, как попасть в государственную программу, как поймать пугливую кошку и ухаживать за ней после операции.',
+        en: 'What neutering costs, how to join the government programme, how to catch a fearful cat and care for it after surgery.',
+        el: 'Πόσο κοστίζει η στείρωση, πώς να συμμετάσχετε στο κρατικό πρόγραμμα, πώς να πιάσετε μια φοβισμένη γάτα και να τη φροντίσετε μετά την επέμβαση.'
       }
     }
   ]
