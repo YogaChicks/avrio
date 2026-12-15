@@ -60,8 +60,8 @@ window.SITE_CONTENT = {
         el: 'Απορρίμματα στην Κύπρο: πόσα πετάμε και πόσα ανακυκλώνουμε'
       },
       summary: {
-        ru: 'Кипр перерабатывает 15,8% бытовых отходов — меньше всех в ЕС, а две трети мусора уходит на свалку. Цифры Eurostat, цели ЕС и что меняется: Pay As You Throw, налог на захоронение, новый сортировочный завод.',
-        en: 'Cyprus recycles 15.8% of municipal waste — the lowest in the EU — and two thirds goes to landfill. Eurostat figures, EU targets and what is changing: Pay As You Throw, a landfill tax and a new sorting plant.',
+        ru: 'Кипр перерабатывает 15,8% бытовых отходов — меньше всех в ЕС, а две трети мусора уходит на свалку. Цифры Eurostat, цели ЕС и что меняется. Плюс памятка: как сортировать и куда сдавать мебель, технику, батарейки и одежду.',
+        en: 'Cyprus recycles 15.8% of municipal waste — the lowest in the EU — and two thirds goes to landfill. Eurostat figures, EU targets and what is changing. Plus a practical guide: how to sort and where to take furniture, appliances, batteries and clothes.',
         el: 'Η Κύπρος ανακυκλώνει το 15,8% των αστικών αποβλήτων — το χαμηλότερο ποσοστό στην ΕΕ — και τα δύο τρίτα καταλήγουν σε χωματερές. Στοιχεία Eurostat, στόχοι της ΕΕ και τι αλλάζει.'
       }
     },
