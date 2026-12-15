@@ -53,6 +53,19 @@ window.SITE_CONTENT = {
   // Materials: articles and research. "kind": article | research; "region": cyprus | international.
   // "url" can be one link, or one per language: { ru: '...', en: '...' }. "image" and "imageCredit" are optional.
   materials: [
+    { kind: 'article', region: 'cyprus', url: { ru: 'articles/ai-apps-cyprus.html' },
+      image: 'assets/ai-trees.jpg', imageCredit: 'Photo: Irsyad Rifqi / Unsplash',
+      title: {
+        ru: 'AI-приложения для экологии, полезные на Кипре',
+        en: 'AI apps for nature that are useful in Cyprus',
+        el: 'Εφαρμογές AI για τη φύση, χρήσιμες στην Κύπρο'
+      },
+      summary: {
+        ru: 'Бесплатные приложения, которые узнают растения и птиц, помогают следить за опасными комарами и показывают качество воздуха.',
+        en: 'Free apps that identify plants and birds, help track dangerous mosquitoes and show air quality.',
+        el: 'Δωρεάν εφαρμογές που αναγνωρίζουν φυτά και πουλιά, βοηθούν στην παρακολούθηση επικίνδυνων κουνουπιών και δείχνουν την ποιότητα του αέρα.'
+      }
+    },
     { kind: 'research', region: 'cyprus', topic: 'housing', url: { ru: 'research/earthquakes-buildings-cyprus.html' },
       title: {
         ru: 'Высотки и землетрясения: насколько безопасны дома на Кипре',
@@ -77,19 +90,8 @@ window.SITE_CONTENT = {
         el: 'Η Κύπρος ανακυκλώνει το 15,8% των αστικών αποβλήτων — το χαμηλότερο ποσοστό στην ΕΕ — και τα δύο τρίτα καταλήγουν σε χωματερές. Στοιχεία Eurostat, στόχοι της ΕΕ και τι αλλάζει.'
       }
     },
-    { kind: 'article', region: 'cyprus', url: { ru: 'articles/ai-apps-cyprus.html' },
-      title: {
-        ru: 'AI-приложения для экологии, полезные на Кипре',
-        en: 'AI apps for nature that are useful in Cyprus',
-        el: 'Εφαρμογές AI για τη φύση, χρήσιμες στην Κύπρο'
-      },
-      summary: {
-        ru: 'Бесплатные приложения, которые узнают растения и птиц, помогают следить за опасными комарами и показывают качество воздуха.',
-        en: 'Free apps that identify plants and birds, help track dangerous mosquitoes and show air quality.',
-        el: 'Δωρεάν εφαρμογές που αναγνωρίζουν φυτά και πουλιά, βοηθούν στην παρακολούθηση επικίνδυνων κουνουπιών και δείχνουν την ποιότητα του αέρα.'
-      }
-    },
     { kind: 'research', region: 'cyprus', url: { ru: 'research/cyprus-concerns-2026.html' },
+      image: 'assets/family-beach.jpg', imageCredit: 'Photo: Natalya Zaritskaya / Unsplash',
       title: {
         ru: 'Что беспокоит жителей Кипра',
         en: 'What worries people in Cyprus',
@@ -154,6 +156,7 @@ window.SITE_CONTENT = {
       }
     },
     { kind: 'article', region: 'cyprus', topic: 'sterilisation', url: { ru: 'articles/neutering-stray-cats-cyprus.html', en: 'articles/neutering-stray-cats-cyprus-en.html' },
+      image: 'assets/cat-bench.jpg', imageCredit: 'Photo: Javid Bunyadzade / Unsplash',
       title: {
         ru: 'Стерилизация уличных кошек на Кипре: вопросы и ответы',
         en: 'Neutering stray cats in Cyprus: questions and answers',
