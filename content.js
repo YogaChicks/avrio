@@ -46,6 +46,18 @@ window.SITE_CONTENT = {
   // Materials: articles and research. "kind": article | research; "region": cyprus | international.
   // "url" can be one link, or one per language: { ru: '...', en: '...' }. "image" and "imageCredit" are optional.
   materials: [
+    { kind: 'article', region: 'cyprus', topic: 'sterilisation', url: { ru: 'articles/neutering-stray-cats-cyprus.html', en: 'articles/neutering-stray-cats-cyprus-en.html' },
+      title: {
+        ru: 'Стерилизация уличных кошек на Кипре: вопросы и ответы',
+        en: 'Neutering stray cats in Cyprus: questions and answers',
+        el: 'Στείρωση αδέσποτων γατών στην Κύπρο: ερωτήσεις και απαντήσεις'
+      },
+      summary: {
+        ru: 'Сколько стоит стерилизация, как попасть в государственную программу, как поймать пугливую кошку и ухаживать за ней после операции.',
+        en: 'What neutering costs, how to join the government programme, how to catch a fearful cat and care for it after surgery.',
+        el: 'Πόσο κοστίζει η στείρωση, πώς να συμμετάσχετε στο κρατικό πρόγραμμα, πώς να πιάσετε μια φοβισμένη γάτα και να τη φροντίσετε μετά την επέμβαση.'
+      }
+    },
     { kind: 'article', region: 'cyprus', url: { ru: 'articles/ai-apps-cyprus.html' },
       title: {
         ru: 'AI-приложения для экологии, полезные на Кипре',
